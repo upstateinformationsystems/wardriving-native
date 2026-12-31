@@ -1,0 +1,708 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		EE0000000000000000000010 /* SharedSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000101 /* SharedSnapshot.swift */; };
+		EE0000000000000000000011 /* SurveyLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000102 /* SurveyLiveActivity.swift */; };
+		EE0000000000000000000012 /* SharedSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000101 /* SharedSnapshot.swift */; };
+		EE0000000000000000000013 /* WardrivingWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000201 /* WardrivingWidget.swift */; };
+		EE0000000000000000000014 /* SurveyLiveActivityConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000202 /* SurveyLiveActivityConfiguration.swift */; };
+		EE0000000000000000000015 /* WardrivingWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000203 /* WardrivingWidgetBundle.swift */; };
+		EE0000000000000000000016 /* SurveySnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000103 /* SurveySnapshotTests.swift */; };
+		EE0000000000000000000017 /* WardrivingWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000200 /* WardrivingWidget.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		377E1B3530A6D49E007AD93A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000070 /* Assets.xcassets */; };
+		AA0000000000000000000040 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000030 /* App.swift */; };
+		AA0000000000000000000041 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000031 /* ContentView.swift */; };
+		AA0000000000000000000042 /* Sources/BackgroundTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000032 /* Sources/BackgroundTracker.swift */; };
+		AA0000000000000000000043 /* RadioScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000035 /* RadioScanner.swift */; };
+		AA0000000000000000000044 /* ServerClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000036 /* ServerClient.swift */; };
+		AA0000000000000000000045 /* SurveyController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000037 /* SurveyController.swift */; };
+		AA0000000000000000000046 /* WardrivingShared.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000038 /* WardrivingShared.framework */; };
+		AA0000000000000000000050 /* Parity.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000051 /* Parity.swift */; };
+		AA0000000000000000000061 /* GridDiskStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000060 /* GridDiskStore.swift */; };
+		AA0000000000000000000063 /* CoverageGeoJSON.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000062 /* CoverageGeoJSON.swift */; };
+		AA0000000000000000000071 /* Assets.xcassets in Frameworks */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000070 /* Assets.xcassets */; };
+		AA0000000000000000000073 /* Ladder.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000072 /* Ladder.swift */; };
+		AA0000000000000000000075 /* NodeClustering.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000074 /* NodeClustering.swift */; };
+		BB00000000000000000000001 /* WardrivingUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000000002 /* WardrivingUITests.swift */; };
+		CC00000000000000000000001 /* ServerPickerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC00000000000000000000002 /* ServerPickerUITests.swift */; };
+		DD00000000000000000000001 /* LadderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD00000000000000000000002 /* LadderTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		EE0000000000000000000101 /* SharedSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedSnapshot.swift; sourceTree = "<group>"; };
+		EE0000000000000000000102 /* SurveyLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurveyLiveActivity.swift; sourceTree = "<group>"; };
+		EE0000000000000000000103 /* SurveySnapshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurveySnapshotTests.swift; sourceTree = "<group>"; };
+		EE0000000000000000000104 /* Wardriving.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Wardriving.entitlements; sourceTree = "<group>"; };
+		EE0000000000000000000200 /* WardrivingWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WardrivingWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		EE0000000000000000000201 /* WardrivingWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WardrivingWidget.swift; sourceTree = "<group>"; };
+		EE0000000000000000000202 /* SurveyLiveActivityConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurveyLiveActivityConfiguration.swift; sourceTree = "<group>"; };
+		EE0000000000000000000203 /* WardrivingWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WardrivingWidgetBundle.swift; sourceTree = "<group>"; };
+		EE0000000000000000000204 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		EE0000000000000000000205 /* WardrivingWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = WardrivingWidget.entitlements; sourceTree = "<group>"; };
+		AA0000000000000000000030 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		AA0000000000000000000031 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000032 /* Sources/BackgroundTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BackgroundTracker.swift; sourceTree = "<group>"; };
+		AA0000000000000000000033 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA0000000000000000000034 /* Wardriving.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Wardriving.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000000000000000000035 /* RadioScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioScanner.swift; sourceTree = "<group>"; };
+		AA0000000000000000000036 /* ServerClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerClient.swift; sourceTree = "<group>"; };
+		AA0000000000000000000037 /* SurveyController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurveyController.swift; sourceTree = "<group>"; };
+		AA0000000000000000000038 /* WardrivingShared.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WardrivingShared.framework; path = shared/build/bin/iosSimulatorArm64/debugFramework/WardrivingShared.framework; sourceTree = SOURCE_ROOT; };
+		AA0000000000000000000051 /* Parity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Parity.swift; sourceTree = "<group>"; };
+		AA0000000000000000000060 /* GridDiskStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridDiskStore.swift; sourceTree = "<group>"; };
+		AA0000000000000000000062 /* CoverageGeoJSON.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoverageGeoJSON.swift; sourceTree = "<group>"; };
+		AA0000000000000000000070 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA0000000000000000000072 /* Ladder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ladder.swift; sourceTree = "<group>"; };
+		AA0000000000000000000074 /* NodeClustering.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NodeClustering.swift; sourceTree = "<group>"; };
+		BB00000000000000000000002 /* WardrivingUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WardrivingUITests.swift; sourceTree = "<group>"; };
+		BB00000000000000000000003 /* WardrivingUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WardrivingUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC00000000000000000000002 /* ServerPickerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerPickerUITests.swift; sourceTree = "<group>"; };
+		DD00000000000000000000002 /* LadderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LadderTests.swift; sourceTree = "<group>"; };
+		DD00000000000000000000003 /* WardrivingTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WardrivingTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EE0000000000000000000402 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* Begin PBXCopyFilesBuildPhase section */
+		EE0000000000000000000404 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			 dstSubfolderSpec = 13;
+			files = (
+				EE0000000000000000000017 /* WardrivingWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+		AA0000000000000000000007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000046 /* WardrivingShared.framework in Frameworks */,
+				AA0000000000000000000071 /* Assets.xcassets in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		EE0000000000000000000300 /* WardrivingWidget */ = {
+			isa = PBXGroup;
+			children = (
+				EE0000000000000000000201 /* WardrivingWidget.swift */,
+				EE0000000000000000000202 /* SurveyLiveActivityConfiguration.swift */,
+				EE0000000000000000000203 /* WardrivingWidgetBundle.swift */,
+				EE0000000000000000000204 /* Info.plist */,
+				EE0000000000000000000205 /* WardrivingWidget.entitlements */,
+			);
+			path = WardrivingWidget;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				BB00000000000000000000004 /* WardrivingUITests */,
+				DD00000000000000000000004 /* WardrivingTests */,
+				AA0000000000000000000030 /* App.swift */,
+				AA0000000000000000000031 /* ContentView.swift */,
+				AA0000000000000000000032 /* Sources/BackgroundTracker.swift */,
+				AA0000000000000000000035 /* RadioScanner.swift */,
+				AA0000000000000000000036 /* ServerClient.swift */,
+				AA0000000000000000000000072 /* Ladder.swift */,
+				AA0000000000000000000000074 /* NodeClustering.swift */,
+				AA0000000000000000000051 /* Parity.swift */,
+				AA0000000000000000000037 /* SurveyController.swift */,
+				AA0000000000000000000060 /* GridDiskStore.swift */,
+				AA0000000000000000000062 /* CoverageGeoJSON.swift */,
+				AA0000000000000000000033 /* Info.plist */,
+				AA0000000000000000000038 /* WardrivingShared.framework */,
+				AA0000000000000000000070 /* Assets.xcassets */,
+				EE0000000000000000000101 /* SharedSnapshot.swift */,
+				EE0000000000000000000102 /* SurveyLiveActivity.swift */,
+				EE0000000000000000000104 /* Wardriving.entitlements */,
+				EE0000000000000000000300 /* WardrivingWidget */,
+				AA0000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BB00000000000000000000003 /* WardrivingUITests.xctest */,
+				DD00000000000000000000003 /* WardrivingTests.xctest */,
+				AA0000000000000000000034 /* Wardriving.app */,
+				EE0000000000000000000200 /* WardrivingWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BB00000000000000000000004 /* WardrivingUITests */ = {
+			isa = PBXGroup;
+			children = (
+				BB00000000000000000000002 /* WardrivingUITests.swift */,
+				CC00000000000000000000002 /* ServerPickerUITests.swift */,
+			);
+			path = WardrivingUITests;
+			sourceTree = "<group>";
+		};
+		DD00000000000000000000004 /* WardrivingTests */ = {
+			isa = PBXGroup;
+			children = (
+				DD00000000000000000000002 /* LadderTests.swift */,
+				EE0000000000000000000103 /* SurveySnapshotTests.swift */,
+			);
+			path = WardrivingTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EE0000000000000000000400 /* WardrivingWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EE0000000000000000000405 /* Build configuration list for PBXNativeTarget "WardrivingWidget" */;
+			buildPhases = (
+				EE0000000000000000000401 /* Sources */,
+				EE0000000000000000000402 /* Frameworks */,
+				EE0000000000000000000403 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WardrivingWidget;
+			productName = WardrivingWidget;
+			productReference = EE0000000000000000000200 /* WardrivingWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		AA0000000000000000000004 /* Wardriving */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA0000000000000000000021 /* Build configuration list for PBXNativeTarget "Wardriving" */;
+			buildPhases = (
+				AA0000000000000000000005 /* Sources */,
+				AA0000000000000000000007 /* Frameworks */,
+				AA0000000000000000000006 /* Resources */,
+				EE0000000000000000000404 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EE0000000000000000000406 /* PBXTargetDependency */,
+			);
+			name = Wardriving;
+			productName = Wardriving;
+			productReference = AA0000000000000000000034 /* Wardriving.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BB00000000000000000000005 /* WardrivingUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB00000000000000000000009 /* Build configuration list for PBXNativeTarget "WardrivingUITests" */;
+			buildPhases = (
+				BB00000000000000000000006 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WardrivingUITests;
+			productName = WardrivingUITests;
+			productReference = BB00000000000000000000003 /* WardrivingUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		DD00000000000000000000005 /* WardrivingTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DD0000000000000000000000A /* Build configuration list for PBXNativeTarget "WardrivingTests" */;
+			buildPhases = (
+				DD00000000000000000000006 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DD00000000000000000000007 /* PBXTargetDependency */,
+			);
+			name = WardrivingTests;
+			productName = WardrivingTests;
+			productReference = DD00000000000000000000003 /* WardrivingTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2720;
+			};
+			buildConfigurationList = AA0000000000000000000020 /* Build configuration list for PBXProject "Wardriving" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA0000000000000000000002;
+			productRefGroup = AA0000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA0000000000000000000004 /* Wardriving */,
+				BB00000000000000000000005 /* WardrivingUITests */,
+				DD00000000000000000000005 /* WardrivingTests */,
+				EE0000000000000000000400 /* WardrivingWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EE0000000000000000000403 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000006 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				377E1B3530A6D49E007AD93A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EE0000000000000000000401 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EE0000000000000000000012 /* SharedSnapshot.swift in Sources */,
+				EE0000000000000000000013 /* WardrivingWidget.swift in Sources */,
+				EE0000000000000000000014 /* SurveyLiveActivityConfiguration.swift in Sources */,
+				EE0000000000000000000015 /* WardrivingWidgetBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000040 /* App.swift in Sources */,
+				AA0000000000000000000041 /* ContentView.swift in Sources */,
+				AA0000000000000000000042 /* Sources/BackgroundTracker.swift in Sources */,
+				AA0000000000000000000043 /* RadioScanner.swift in Sources */,
+				AA0000000000000000000044 /* ServerClient.swift in Sources */,
+				AA0000000000000000000073 /* Ladder.swift in Sources */,
+				AA0000000000000000000075 /* NodeClustering.swift in Sources */,
+				AA0000000000000000000050 /* Parity.swift in Sources */,
+				AA0000000000000000000045 /* SurveyController.swift in Sources */,
+				AA0000000000000000000061 /* GridDiskStore.swift in Sources */,
+				AA0000000000000000000063 /* CoverageGeoJSON.swift in Sources */,
+				EE0000000000000000000010 /* SharedSnapshot.swift in Sources */,
+				EE0000000000000000000011 /* SurveyLiveActivity.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB00000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB00000000000000000000001 /* WardrivingUITests.swift in Sources */,
+				CC00000000000000000000001 /* ServerPickerUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD00000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DD00000000000000000000001 /* LadderTests.swift in Sources */,
+				EE0000000000000000000016 /* SurveySnapshotTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EE0000000000000000000406 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EE0000000000000000000400 /* WardrivingWidget */;
+			targetName = WardrivingWidget;
+		};
+		DD00000000000000000000007 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA0000000000000000000004 /* Wardriving */;
+			targetName = Wardriving;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		EE0000000000000000000407 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WardrivingWidget/WardrivingWidget.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 55;
+				DEVELOPMENT_TEAM = FG55DKB67D;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WardrivingWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.6.44;
+				PRODUCT_BUNDLE_IDENTIFIER = org.wardriving.ios.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		EE0000000000000000000408 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WardrivingWidget/WardrivingWidget.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 55;
+				DEVELOPMENT_TEAM = FG55DKB67D;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WardrivingWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.6.44;
+				PRODUCT_BUNDLE_IDENTIFIER = org.wardriving.ios.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		AA0000000000000000000010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				COPY_PHASE_STRIP = NO;
+				DEVELOPMENT_TEAM = FG55DKB67D;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AA0000000000000000000011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				COPY_PHASE_STRIP = NO;
+				DEVELOPMENT_TEAM = FG55DKB67D;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA0000000000000000000012 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = FG55DKB67D;
+				ENABLE_PREVIEWS = NO;
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = "$(SRCROOT)/shared/build/bin/iosArm64/debugFramework";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = "$(SRCROOT)/shared/build/bin/iosSimulatorArm64/debugFramework";
+				CODE_SIGN_ENTITLEMENTS = Wardriving.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.6.44;
+				CURRENT_PROJECT_VERSION = 55;
+				OTHER_LDFLAGS = "-lsqlite3";
+				PRODUCT_BUNDLE_IDENTIFIER = org.wardriving.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AA0000000000000000000013 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = FG55DKB67D;
+				ENABLE_PREVIEWS = NO;
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = "$(SRCROOT)/shared/build/bin/iosArm64/releaseFramework";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = "$(SRCROOT)/shared/build/bin/iosSimulatorArm64/releaseFramework";
+				CODE_SIGN_ENTITLEMENTS = Wardriving.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.6.44;
+				CURRENT_PROJECT_VERSION = 55;
+				OTHER_LDFLAGS = "-lsqlite3";
+				PRODUCT_BUNDLE_IDENTIFIER = org.wardriving.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		BB0000000000000000000000A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = FG55DKB67D;
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = "$(SRCROOT)/shared/build/bin/iosArm64/debugFramework";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = "$(SRCROOT)/shared/build/bin/iosSimulatorArm64/debugFramework";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PLATFORM_DIR)/Developer/Library/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.wardriving.iosUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphonesimulator;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Wardriving;
+			};
+			name = Debug;
+		};
+		BB0000000000000000000000B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = FG55DKB67D;
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = "$(SRCROOT)/shared/build/bin/iosArm64/debugFramework";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = "$(SRCROOT)/shared/build/bin/iosSimulatorArm64/debugFramework";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PLATFORM_DIR)/Developer/Library/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.wardriving.iosUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Wardriving;
+			};
+			name = Release;
+		};
+		DD00000000000000000000008 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = FG55DKB67D;
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = "$(SRCROOT)/shared/build/bin/iosArm64/debugFramework";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = "$(SRCROOT)/shared/build/bin/iosSimulatorArm64/debugFramework";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PLATFORM_DIR)/Developer/Library/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.wardriving.iosTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphonesimulator;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Wardriving.app/Wardriving";
+				TEST_TARGET_NAME = Wardriving;
+			};
+			name = Debug;
+		};
+		DD00000000000000000000009 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = FG55DKB67D;
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = "$(SRCROOT)/shared/build/bin/iosArm64/debugFramework";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = "$(SRCROOT)/shared/build/bin/iosSimulatorArm64/debugFramework";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PLATFORM_DIR)/Developer/Library/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.wardriving.iosTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Wardriving.app/Wardriving";
+				TEST_TARGET_NAME = Wardriving;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		EE0000000000000000000405 /* Build configuration list for PBXNativeTarget "WardrivingWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EE0000000000000000000407 /* Debug */,
+				EE0000000000000000000408 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA0000000000000000000020 /* Build configuration list for PBXProject "Wardriving" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000010 /* Debug */,
+				AA0000000000000000000011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AA0000000000000000000021 /* Build configuration list for PBXNativeTarget "Wardriving" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000012 /* Debug */,
+				AA0000000000000000000013 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BB00000000000000000000009 /* Build configuration list for PBXNativeTarget "WardrivingUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB0000000000000000000000A /* Debug */,
+				BB0000000000000000000000B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DD0000000000000000000000A /* Build configuration list for PBXNativeTarget "WardrivingTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD00000000000000000000008 /* Debug */,
+				DD00000000000000000000009 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA0000000000000000000001 /* Project object */;
+}

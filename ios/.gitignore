@@ -1,0 +1,8 @@
+build/
+DerivedData/
+xcuserdata/
+*.xcscmblueprint
+.DS_Store
+shared/build/
+shared/.gradle/
+.gradle/

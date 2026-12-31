@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Explicit dark theme: an unthemed activity on Samsung One UI resolves the
+         device default and can render as "header (action bar) + black content".
+         This pins a known-good black full-screen theme with NO action bar, so the
+         layout's own text/button are the only things drawn. -->
+    <style name="Theme.Wardriving" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:colorAccent">#4ade80</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

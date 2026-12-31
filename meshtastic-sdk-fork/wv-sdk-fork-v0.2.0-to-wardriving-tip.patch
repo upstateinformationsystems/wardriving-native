@@ -1,0 +1,49 @@
+diff --git a/build.gradle.kts b/build.gradle.kts
+index dd8e7d8..cea3cb5 100644
+--- a/build.gradle.kts
++++ b/build.gradle.kts
+@@ -36,11 +36,10 @@
+     }
+ }
+ 
+-val resolvedVersion: String = if (gradle.parent == null) {
+-    extensions.getByType<pl.allegro.tech.build.axion.release.domain.VersionConfig>().version
+-} else {
+-    "0.0.0-composite"
+-}
++// WARDRIVING-FORK: pin the published GAV to the exact upstream 0.2.0 this fork
++// patches. Axion would otherwise derive 0.2.1-SNAPSHOT from the post-tag commit,
++// and consumers (wardriving-native ios/shared) declare 0.2.0.
++val resolvedVersion: String = "0.2.0"
+ 
+ allprojects {
+     group = "org.meshtastic"
+diff --git a/core/src/commonMain/kotlin/org/meshtastic/sdk/internal/MeshEngine.kt b/core/src/commonMain/kotlin/org/meshtastic/sdk/internal/MeshEngine.kt
+index 716f207..40f847f 100644
+--- a/core/src/commonMain/kotlin/org/meshtastic/sdk/internal/MeshEngine.kt
++++ b/core/src/commonMain/kotlin/org/meshtastic/sdk/internal/MeshEngine.kt
+@@ -2332,6 +2332,24 @@ private fun handleHandshakeTimeout(msg: EngineMessage.HandshakeTimeout) {
+         if (handshakeStage != msg.stage) return
+         logger.error(TAG) { "Handshake timeout at stage ${msg.stage.toDisplayName()}" }
+ 
++        // WARDRIVING-FORK: a silent seed is NON-FATAL. Some radios never answer
++        // get_owner_request (e.g. Meshtastic test hardware); failing the whole
++        // handshake there strands a session that is otherwise fully usable — the
++        // official Meshtastic-Apple app has no seed gate at all and proceeds
++        // with an empty session passkey (local admin needs no passkey; any
++        // later admin response re-latches it). Mirror that: warn and go Ready
++        // without a passkey. Stage 1/2 timeouts remain fatal — upstream behavior.
++        if (msg.stage == HandshakeStage.SeedingSession) {
++            events.tryEmit(
++                MeshEvent.ProtocolWarning(
++                    "seed response never arrived — continuing without session passkey",
++                    details = mapOf("stage" to msg.stage.toDisplayName()),
++                ),
++            )
++            transitionToReady()
++            return
++        }
++
+         // emit a structured ProtocolWarning so consumers can distinguish
+         // "seed never landed" (handshake reached SeedingSession but get_owner_response never
+         // arrived) from "Stage 1/2 never started". The thrown HandshakeTimeout exception

@@ -1,0 +1,91 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- ── Background work: the whole reason a native app beats the PWA ──────
+         The web client CANNOT hold a Bluetooth link off-screen (Web Bluetooth
+         drops GATT on tab-hide; Android Chrome kills backgrounded tabs). A native
+         app keeps BLE + GPS alive with an OS-backed foreground service. -->
+
+    <!-- Server REST (/api/grid, /api/report, /api/ladder) + Esri map tiles -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- In-app update: install the APK this app downloads (user confirms in the
+         system installer; the APK is hash-verified against the server manifest). -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Radio link + background GPS (FGS types, Android 14 / API 34+) -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+
+    <!-- BLE scan/connect (Android 12+); never derives location from scan results -->
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN"
+        android:usesPermissionFlags="neverForLocation" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <!-- Pre-Android-12 fallback -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <!-- Background location for continuous grid mapping (API 29+) -->
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="true" />
+    <uses-feature android:name="android.hardware.location.gps" android:required="false" />
+
+    <application
+        android:label="Wardriving"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:allowBackup="false">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Wardriving"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- The background link + GPS service. Android 14 (API 34+) REQUIRES the
+             service type to be declared; startForeground of an undeclared type
+             throws MissingForegroundServiceTypeException. This service is both
+             connectedDevice (holds the radio BLE link) and location (GPS for the
+             survey grid). -->
+        <service
+            android:name=".SurveyForegroundService"
+            android:exported="false"
+            android:foregroundServiceType="connectedDevice|location" />
+
+
+        <!-- Shares the downloaded update APK with the system package installer. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.updates"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <!-- Receives the PackageInstaller session outcome (success/failure + reason). -->
+        <receiver
+            android:name=".InstallResultReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="org.wardriving.android.INSTALL_RESULT" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Shizuku bridge: lets the app install its own update at shell privilege
+             (the OEM package installer refuses app-initiated installs here). -->
+        <provider
+            android:name="rikka.shizuku.ShizukuProvider"
+            android:authorities="${applicationId}.shizuku"
+            android:multiprocess="false"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" />
+    </application>
+</manifest>

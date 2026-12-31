@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- GATES G9: iOS background execution modes.
+         bluetooth-central — Core Bluetooth keeps the radio link (and state
+             restoration) alive while the app is off-screen; the system wakes the
+             app to deliver characteristic updates.
+         location — continuous background location for grid mapping. Placed in
+             Apple's "navigation / continuous tracking" category the docs allow.
+    -->
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>bluetooth-central</string>
+        <string>location</string>
+    </array>
+
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>Wardriving connects to your Meshtastic radio over Bluetooth to broadcast survey pings and map mesh coverage.</string>
+
+    <!-- Both location strings are REQUIRED by App Review: "Always" is needed to
+         run the survey with the phone locked/backgrounded (the whole point). -->
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Wardriving uses your location to map which mesh cells your radio covers while you drive.</string>
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>Wardriving maps continuous coverage in the background while you're on the road, even when the app is not open.</string>
+    <key>NSLocationAlwaysUsageDescription</key>
+    <string>Background coverage mapping needs your location while the app is not in the foreground.</string>
+
+    <key>CFBundleDisplayName</key>
+    <string>Wardriving</string>
+
+    <!-- Standard bundle keys: resolved by xcodebuild from build settings. -->
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>$(PRODUCT_NAME)</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>NSSupportsLiveActivities</key>
+    <true/>
+    <key>CFBundleShortVersionString</key>
+    <string>$(MARKETING_VERSION)</string>
+    <key>CFBundleVersion</key>
+    <string>$(CURRENT_PROJECT_VERSION)</string>
+    <key>ITSAppUsesNonExemptEncryption</key>
+    <false/>
+
+    <key>CFBundleIconName</key>
+    <string>AppIcon</string>
+
+    <key>UILaunchScreen</key>
+    <dict/>
+
+    <!-- ATS (GATES G6, narrowed 2026-11): NSAllowsArbitraryLoads was true; now
+         restricted to the sanctioned paths:
+           - NSAllowsLocalNetworking: Bonjour/.local LAN peers.
+           - tail9b7a54.ts.net (+subdomains, e.g. agent.): cleartext allowed so
+             direct http://tailnet-host:8000 / ws:// works next to the HTTPS funnel.
+         BEHAVIOR CHANGE (Gregory-approved): raw-LAN-IP http servers (http://
+         192.168.x.x:8000) now FAIL on iOS — ATS cannot exception raw IPs. The
+         sanctioned path is the tailnet URL (*.tail9b7a54.ts.net; dev instance:
+         agent.tail9b7a54.ts.net). Users on a LAN-IP server must switch to the
+         tailnet host; the connect flow's /api/hello probe gives them the error. -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <false/>
+        <key>NSAllowsLocalNetworking</key>
+        <true/>
+        <key>NSExceptionDomains</key>
+        <dict>
+            <key>tail9b7a54.ts.net</key>
+            <dict>
+                <key>NSIncludesSubdomains</key>
+                <true/>
+                <key>NSExceptionAllowsInsecureHTTPLoads</key>
+                <true/>
+            </dict>
+        </dict>
+    </dict>
+</dict>
+</plist>
